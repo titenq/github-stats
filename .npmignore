@@ -1,0 +1,9 @@
+src/
+node_modules/
+dist/
+.git/
+.gitignore
+.npmignore
+tsconfig.json
+oxlintrc.json
+package-lock.json
